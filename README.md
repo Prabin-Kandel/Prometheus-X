@@ -1,3 +1,8 @@
+Team Name: Chiya & Code
+Team Members: Aarav Baral
+              Prabin Kandel
+              Akarsha Acharya
+              
 # PROMETHEUS X — SOFTWARE DEVELOPMENT PLAN
 
 **Tagline:** Monitor. Assess. Protect.
