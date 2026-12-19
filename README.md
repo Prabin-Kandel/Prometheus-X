@@ -1,2 +1,95 @@
-# Agni-Niyantran
-A web-based environmental monitoring and forest fire risk assessment platform using real-time sensor data and GPS-based monitoring.
+# AGNI NIYANTRAN — SOFTWARE DEVELOPMENT PLAN
+
+**Tagline:** Monitor. Assess. Protect.
+
+## 1. Project Overview
+Agni Niyantran is a forest fire risk monitoring and environmental assessment system. It collects environmental data from multiple hardware modules and displays readings, analysis, risk assessments, and GPS locations through a web platform.
+
+## 2. Software Responsibilities
+- Frontend development
+- Backend development
+- Database management
+- Authentication and authorization
+- User and module management
+- Sensor data integration
+- Data analysis and visualization
+- Environmental fire-risk assessment
+- GPS map integration
+- Testing and deployment
+
+## 3. Technology Stack
+
+| Component | Technology |
+|---|---|
+| Frontend | HTML, CSS, JavaScript |
+| Backend | Supabase |
+| Database | PostgreSQL |
+| Authentication | Supabase Auth |
+| Charts | Apache ECharts |
+| Maps | Leaflet |
+| Hosting | Cloudflare |
+| Version Control | GitHub |
+
+## 4. Website Structure
+
+### A. Public Website
+- Home
+- About the Project
+- How It Works
+- Impact / Benefits
+- Authorized Login
+- Administrator Login
+
+### B. Authorized Dashboard
+1. **Overview** — Module status, latest readings, and overall risk assessment.
+2. **Analysis** — Environmental readings, interactive charts, and module comparisons.
+3. **Prediction / Fire Risk Assessment** — Risk scores, individual module assessments, historical trends, and GPS map.
+
+### C. Administrator Dashboard
+1. **Overview**
+2. **Analysis**
+3. **Prediction / Fire Risk Assessment**
+4. **User Management** — Add, edit, activate, deactivate, and remove authorized users.
+5. **Module Management** — Register, edit, activate, deactivate, and remove monitoring modules.
+
+## 5. Environmental Data
+The software will process data received from hardware:
+
+- Temperature
+- Humidity
+- Soil Moisture
+- Atmospheric Pressure
+- Smoke
+- GPS Coordinates
+
+## 6. System Architecture
+
+Hardware → Backend/API → Database → Data Processing → Web Dashboard
+
+The software will receive actual hardware data, store it, analyze environmental conditions, calculate risk-assessment scores, and display the results.
+
+## 7. Development Plan
+1. Project and GitHub setup
+2. Frontend development
+3. Backend and database setup
+4. Authentication and dashboard development
+5. Analytics, risk assessment, and GPS integration
+6. Hardware integration
+7. Testing and deployment
+
+## 8. Hardware Details — To Be Added
+*This section will be completed using specifications provided by the hardware team.*
+
+- Microcontroller:
+- Sensors and components:
+- GPS module:
+- Circuit and wiring:
+- Power supply:
+- Communication method:
+- Firmware:
+- Hardware data format:
+- Testing details:
+
+---
+
+**Note:** This is our initial development plan. We can make reasonable changes as development and hardware integration progress.
