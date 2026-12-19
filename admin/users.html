@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <script src="../js/core/theme-bootstrap.js"></script>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Authorized Users — Prometheus X Admin</title>
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/variables.css" />
+    <link rel="stylesheet" href="../css/authorized/shell.css" />
+    <link rel="stylesheet" href="../css/admin/shell.css" />
+    <link rel="stylesheet" href="../css/admin/phase2-gate.css" />
+    <link rel="stylesheet" href="../css/workspace-exit.css" />
+    <link rel="stylesheet" href="../css/mobile-navigation.css">
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/classic.css">
+  </head>
+  <body data-auth-gate="admin">
+    <div class="admin-shell">
+      <aside class="side admin-side">
+        <a class="side-brand" href="dashboard.html"
+          ><span class="brand-mark">PX</span><span>Prometheus X</span></a
+        >
+        <div class="side-label">Admin control</div>
+                <nav class="side-nav">
+          <a  href="dashboard.html">
+            <span>Control Center</span>
+          </a>
+
+          <a class="active" href="users.html">
+            <span>Authorized Users</span>
+          </a>
+          
+          <a class="" href="module-login.html">
+            <span>Modules</span>
+          </a>
+          <a href="reports.html"><span>Authorized Reports</span></a>
+          <a href="public-requests.html"><span>Public Requests</span></a>
+           
+        </nav>
+        <div class="side-foot">
+          <a
+            class="btn ghost px-settings-link"
+            href="settings.html"
+            aria-label="Settings"
+            title="Settings"
+            ><span aria-hidden="true">⚙</span></a
+          ><a class="btn ghost" href="../public/index.html" id="admin-exit"
+            ><span>Exit admin</span>↗</a
+          >
+        </div>
+      </aside>
+      <main class="main admin-main">
+        <header class="topbar">
+          <span class="crumb">Admin / Authorized Users</span>
+          <div class="top-actions">
+            <span class="tag admin-badge">ADMIN</span>
+          </div>
+        </header>
+        <section class="main-content">
+          <div class="page-title">
+            <div>
+              <div class="eyebrow admin-badge">Admin control</div>
+              <h1>Authorized Users</h1>
+              <p>
+                Add, deactivate and manage the emails allowed to enter private
+                monitoring workspaces.
+              </p>
+            </div>
+          </div>
+          <section class="admin-card card">
+            <div class="panel-head">
+              <div>
+                <div class="panel-title">Authorized identities</div>
+                <div class="panel-sub">
+                  No users are shown until the backend is connected.
+                </div>
+              </div>
+              <button class="btn primary">Add authorized email</button>
+            </div>
+            <div class="empty">
+              <div>
+                <strong>No authorized users</strong>Approved users will appear here.
+              </div>
+            </div>
+          </section>
+        </section>
+        <footer class="px-site-footer" role="contentinfo">
+          <span
+            ><strong>Prometheus X</strong> · Environmental Monitoring &amp;
+            Wildfire Awareness</span
+          ><span
+            >© <span data-px-year></span> Prometheus X · Version
+            <span data-px-version>1.0.0</span></span
+          >
+        </footer>
+      </main>
+    </div>
+    <!-- PX CORE -->
+    <script src="../js/supabase/supabase-config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+    <script src="../js/supabase/supabase-client.js"></script>
+
+    <script src="../js/core/config.js"></script>
+    <script src="../js/core/api.js"></script>
+    <script src="../js/core/ui.js"></script>
+
+    <script type="module" src="../js/admin/phase2-gate.js"></script>
+    <script src="../js/admin/workspace.js"></script>
+
+    <script src="../js/core/workspace-exit.js"></script>
+    <script src="../js/core/site-meta.js"></script>
+    <script src="../js/core/footer.js"></script>
+    <script src="../js/core/theme-settings.js"></script>
+    <script src="../js/core/theme.js"></script>
+    <script src="../js/core/mobile-navigation.js"></script>
+</body>
+</html>

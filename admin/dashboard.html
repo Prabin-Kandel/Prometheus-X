@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <script src="../js/core/theme-bootstrap.js"></script>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Control Center — Prometheus X Admin</title>
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/authorized/shell.css">
+    <link rel="stylesheet" href="../css/admin/shell.css">
+    <link rel="stylesheet" href="../css/admin/phase2-gate.css">
+    <link rel="stylesheet" href="../css/workspace-exit.css">
+    <link rel="stylesheet" href="../css/mobile-navigation.css">
+    <link rel="stylesheet" href="../css/theme.css">
+    <link rel="stylesheet" href="../css/classic.css">
+  </head>
+  <body data-auth-gate="admin">
+    <div class="admin-shell">
+      <aside class="side admin-side">
+        <a class="side-brand" href="dashboard.html">
+          <span class="brand-mark">PX</span>
+          <span>Prometheus X</span>
+        </a>
+        <div class="side-label">Admin control</div>
+        <nav class="side-nav">
+          <a class="active" href="dashboard.html">
+            <span>Control Center</span>
+          </a>
+
+          <a class="" href="users.html">
+            <span>Authorized Users</span>
+          </a>
+          
+          <a class="" href="module-login.html">
+            <span>Modules</span>
+          </a>
+          <a href="reports.html"><span>Authorized Reports</span></a>
+          <a href="public-requests.html"><span>Public Requests</span></a>
+          
+          
+          
+          
+        </nav>
+        <div class="side-foot"><a class="btn ghost px-settings-link" href="settings.html" aria-label="Settings" title="Settings"><span aria-hidden="true">⚙</span></a>
+          <a class="btn ghost" href="../public/index.html" id="admin-exit">
+            <span>Exit admin</span>↗
+          </a>
+        </div>
+      </aside>
+      <main class="main admin-main">
+        <header class="topbar">
+          <span class="crumb">Admin / Control Center</span>
+          <div class="top-actions">
+            
+            <span class="tag admin-badge">ADMIN</span>
+          </div>
+        </header>
+        <section class="main-content">
+          <div class="page-title">
+            <div>
+              <div class="eyebrow admin-badge">System command</div>
+              <h1>Control Center</h1>
+              <p>Manage authorized users, protected module operations and monitoring from one administrative workspace.</p>
+            </div>
+          </div>
+          <div class="grid-2">
+            <section class="admin-card card">
+              <div class="panel-head">
+                <div>
+                  <div class="panel-title">Authorized reports</div>
+                  <div class="panel-sub">Search, review, resolve and export reports sent by signed-in users.</div>
+                </div>
+              </div>
+              <a class="btn primary" href="reports.html">Open reports</a>
+            </section>
+            <section class="admin-card card">
+              <div class="panel-head">
+                <div>
+                  <div class="panel-title">Public requests</div>
+                  <div class="panel-sub">See access requests from the public website and approve or reject them.</div>
+                </div>
+              </div>
+              <a class="btn primary" href="public-requests.html">Open requests</a>
+            </section>
+            <section class="admin-card card">
+              <div class="panel-head">
+                <div>
+                  <div class="panel-title">System status</div>
+                  <div class="panel-sub">The services this workspace depends on.</div>
+                </div>
+              </div>
+              <div class="admin-list">
+                <div class="admin-row"><div><strong>Sign-in</strong><span>Email, password and one-time code</span></div></div>
+                <div class="admin-row"><div><strong>Database</strong><span>Protected storage for users, reports and requests</span></div></div>
+                <div class="admin-row"><div><strong>Module data</strong><span>Ready to receive readings from field modules</span></div></div>
+              </div>
+            </section>
+            <section class="admin-card card">
+              <div class="panel-head">
+                <div>
+                  <div class="panel-title">Modules</div>
+                  <div class="panel-sub">Manage module names, codes, status and linked devices. Modules use their own sign-in for extra security.</div>
+                </div>
+              </div>
+              <a class="btn primary" href="modules.html">Open modules</a>
+            </section>
+          </div>
+        </section>
+      <footer class="px-site-footer" role="contentinfo"><span><strong>Prometheus X</strong> · Environmental Monitoring &amp; Wildfire Awareness</span><span>© <span data-px-year></span> Prometheus X · Version <span data-px-version>1.0.0</span></span></footer></main>
+    </div>
+    <!-- PX CORE -->
+    <script src="../js/supabase/supabase-config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+    <script src="../js/supabase/supabase-client.js"></script>
+    <script src="../js/core/config.js"></script>    <script src="../js/core/api.js"></script>
+    <script src="../js/core/ui.js"></script>
+    <script type="module" src="../js/admin/phase2-gate.js"></script>
+    <script src="../js/admin/workspace.js"></script>
+    <script src="../js/admin/reports-inbox.js"></script>
+    <script src="../js/core/workspace-exit.js"></script>
+    <script src="../js/core/site-meta.js"></script><script src="../js/core/footer.js"></script><script src="../js/core/theme-settings.js"></script><script src="../js/core/theme.js"></script>
+  
+  <script src="../js/core/mobile-navigation.js"></script>
+</body>
+</html>
