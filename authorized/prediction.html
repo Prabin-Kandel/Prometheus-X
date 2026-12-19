@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <script src="../js/core/theme-bootstrap.js"></script>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Intelligence — Prometheus X</title>
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/variables.css" />
+    <link rel="stylesheet" href="../css/authorized/shell.css" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="../css/workspace-exit.css" />
+    <link rel="stylesheet" href="../css/mobile-navigation.css">
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/classic.css">
+  </head>
+  <body data-auth-gate="authorized">
+    <div class="auth-shell">
+      <aside class="side">
+        <a class="side-brand" href="overview.html"
+          ><span class="brand-mark">PX</span><span>Prometheus X</span></a
+        >
+        <div class="side-label">Authorized workspace</div>
+        <nav class="side-nav">
+          <a class="" href="overview.html"><span>Overview</span></a
+          ><a class="" href="analysis.html"><span>Analysis</span></a
+          ><a class="active" href="prediction.html"><span>Intelligence</span></a
+          ><a class="" href="past-data.html"><span>Past Data</span></a
+          ><a class="" href="report.html"><span>Report & Feedback</span></a>
+        </nav>
+        <div class="side-foot">
+          <a
+            class="btn ghost px-settings-link"
+            href="settings.html"
+            aria-label="Settings"
+            title="Settings"
+            ><span aria-hidden="true">⚙</span></a
+          ><a class="btn ghost" href="../public/index.html" id="exit-link"
+            ><span>Exit workspace</span>↗</a
+          >
+        </div>
+      </aside>
+      <main class="main">
+        <header class="topbar">
+          <span class="crumb">Authorized / Intelligence</span>
+          <div class="top-actions"><span class="tag">AUTHORIZED</span></div>
+        </header>
+        <section class="main-content">
+          <div class="page-title">
+            <div>
+              <div class="eyebrow">Operational intelligence</div>
+              <h1>Intelligence</h1>
+              <p>
+                Individual module conditions come first. Risk assessment, active
+                alerts and the geographic field view are presented together for
+                a single operational read.
+              </p>
+            </div>
+            <div class="module-select">
+              <label>MODULE</label
+              ><select class="select">
+                <option>No modules registered</option>
+              </select>
+            </div>
+          </div>
+          <section class="panel card">
+            <div class="panel-head">
+              <div>
+                <div class="panel-title">Selected module data</div>
+                <div class="panel-sub">
+                  Current readings for the selected module, preserved
+                  independently from the prediction layer.
+                </div>
+              </div>
+              <span class="tag">LIVE SOURCE</span>
+            </div>
+            <div class="reading-grid">
+              <div class="reading">
+                <span>Temperature</span><strong>—</strong>
+              </div>
+              <div class="reading"><span>Humidity</span><strong>—</strong></div>
+              <div class="reading"><span>Pressure</span><strong>—</strong></div>
+              <div class="reading">
+                <span>Soil moisture</span><strong>—</strong>
+              </div>
+              <div class="reading">
+                <span>Wind speed</span><strong>—</strong>
+              </div>
+              <div class="reading">
+                <span>Wind direction</span><strong>—</strong>
+              </div>
+              <div class="reading"><span>PM2.5</span><strong>—</strong></div>
+              <div class="reading"><span>MQ-2</span><strong>—</strong></div>
+            </div>
+          </section>
+          <div class="prediction-layout">
+            <section class="risk risk-card">
+              <div class="eyebrow">Fire risk assessment</div>
+              <div class="risk-level">—</div>
+              <p class="risk-note">
+                Risk remains unassessed until real module readings and a defined
+                prediction model are available. HIGH / CRITICAL conditions are
+                the only states that create an alert.
+              </p>
+              <div class="risk-factors">
+                <div class="factor">
+                  <b>Temperature</b>Awaiting measured trend
+                </div>
+                <div class="factor"><b>Humidity</b>Awaiting measured trend</div>
+                <div class="factor"><b>Wind</b>Awaiting measured trend</div>
+                <div class="factor">
+                  <b>Soil moisture</b>Awaiting measured trend
+                </div>
+              </div>
+              <div class="siren">
+                <div class="siren-state">
+                  <span class="status-dot"></span>Siren <strong>OFF</strong>
+                </div>
+                <span class="tag">NO ALERT</span>
+              </div>
+            </section>
+            <section class="panel card risk-card">
+              <div class="panel-head">
+                <div>
+                  <div class="panel-title">Alerts</div>
+                  <div class="panel-sub">
+                    Only high / critical conditions create alert events.
+                  </div>
+                </div>
+              </div>
+              <div class="empty">
+                <div>
+                  <strong>No alerts</strong>When a defined high-risk condition
+                  occurs, its module, time and siren state will be recorded
+                  here.
+                </div>
+              </div>
+            </section>
+          </div>
+          <section class="panel card map-panel risk-card">
+            <div class="panel-head">
+              <div>
+                <div class="panel-title">Field map</div>
+                <div class="panel-sub">
+                  Module locations appear as markers. Wind direction is shown in the corner.
+                </div>
+              </div>
+              <span class="tag">GPS / WIND</span>
+            </div>
+            <div class="map-wrap">
+              <div id="prediction-map" class="map"></div>
+              <div class="map-legend">
+                <b>Directional field</b>
+                <div class="compass">
+                  <span class="compass-arrow">N</span
+                  ><span>Wind direction: —</span>
+                </div>
+              </div>
+              <div class="map-state" id="map-state">
+                No registered module coordinates. The map is ready for real GPS
+                data.
+              </div>
+            </div>
+          </section>
+        </section>
+        <footer class="px-site-footer" role="contentinfo">
+          <span
+            ><strong>Prometheus X</strong> · Environmental Monitoring &amp;
+            Wildfire Awareness</span
+          ><span
+            >© <span data-px-year></span> Prometheus X · Version
+            <span data-px-version>1.0.0</span></span
+          >
+        </footer>
+      </main>
+    </div>
+    <!-- PX CORE -->
+    <script src="../js/modules/project-b-config.js"></script>
+    <script src="../js/supabase/supabase-config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+    <script src="../js/supabase/supabase-client.js"></script>
+    <script src="../js/supabase/supabase-auth.js"></script>
+    <script src="../js/core/config.js"></script>
+    <script src="../js/core/api.js"></script>
+    <script src="../js/core/ui.js"></script>
+    <script src="../js/supabase/role-guard.js"></script>
+    <script src="../js/supabase/auth-guard.js"></script>
+    <script src="../js/authorized/gate.js"></script>
+    <script src="../js/authorized/project-b-data.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="../js/authorized/intelligence.js"></script>
+    <script src="../js/authorized/workspace.js"></script>
+
+    <script src="../js/core/workspace-exit.js"></script>
+    <script src="../js/core/site-meta.js"></script>
+    <script src="../js/core/footer.js"></script>
+    <script src="../js/core/theme-settings.js"></script>
+    <script src="../js/core/theme.js"></script>
+    <script src="../js/core/mobile-navigation.js"></script>
+</body>
+</html>
