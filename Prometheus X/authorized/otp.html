@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <script src="../js/core/theme-bootstrap.js"></script>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Verify Access — Prometheus X</title>
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/variables.css" />
+    <link rel="stylesheet" href="../css/authorized/auth.css" />
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/classic.css">
+  </head>
+  <body>
+    <main class="auth-page">
+      <section class="auth-visual">
+        <a class="auth-brand" href="../public/index.html"
+          ><span class="brand-mark">PX</span><span>Prometheus X</span></a
+        >
+        <div class="auth-visual-copy">
+          <div class="eyebrow">Identity verification</div>
+          <h1>Verify the account.</h1>
+          <p>
+            One-time verification is the final step before a private monitoring
+            session is created.
+          </p>
+        </div>
+        <div class="auth-code">PX / OTP / 03</div>
+      </section>
+      <section class="auth-form-side">
+        <div class="auth-form">
+          <a class="back-link" href="login.html">← Back to sign in</a>
+          <div class="eyebrow">Email verification</div>
+          <h2>Enter your code</h2>
+          <p class="lead">
+            Use the 8-digit OTP sent to the authorized email address.
+          </p>
+          <form id="authorized-otp">
+            <div>
+              <label class="field-label">8-digit verification code</label
+              ><input
+                id="otp-code"
+                class="field otp-input"
+                inputmode="numeric"
+                maxlength="8"
+                autocomplete="one-time-code"
+                placeholder="00000000"
+                required
+              />
+            </div>
+            <div
+              id="form-error"
+              class="form-error"
+              role="alert"
+              aria-live="polite"
+            ></div>
+            <button class="btn primary" type="submit">
+              Open monitoring workspace ↗
+            </button>
+          </form>
+          <p class="form-note">
+            <button class="text-btn" type="button" data-resend-otp>
+              Resend code
+            </button>
+            ·
+            <button class="text-btn" type="button" data-change-email>
+              Change email
+            </button>
+          </p>
+          <div class="auth-small">
+            <span>Secure sign-in</span><span>One-time code</span>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- PX CORE -->
+    <script src="../js/supabase/supabase-config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+    <script src="../js/supabase/supabase-client.js"></script>
+    <script src="../js/supabase/supabase-auth.js"></script>
+    <script src="../js/core/config.js"></script>
+    <script src="../js/core/api.js"></script>
+    <script src="../js/core/ui.js"></script>
+    <script src="../js/supabase/otp-ui.js"></script>
+    <script src="../js/authorized/auth.js"></script>
+
+    <script src="../js/core/site-meta.js"></script>
+    <script src="../js/core/footer.js"></script>
+    <script src="../js/core/theme.js"></script>
+
+  </body>
+</html>

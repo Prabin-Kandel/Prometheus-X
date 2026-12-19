@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <script src="../js/core/theme-bootstrap.js"></script>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Secure sign-in for the Prometheus X Modules administration workspace."
+    />
+    <title>Modules Login — Prometheus X</title>
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/variables.css" />
+    <link rel="stylesheet" href="../css/admin/phase2-login.css" />
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/admin/modules-console.css" />
+    <link rel="stylesheet" href="../css/classic.css">
+  </head>
+  <body>
+    <main class="auth-page module-auth-page">
+      <section class="auth-visual">
+        <a class="auth-brand" href="../public/index.html"
+          ><span class="brand-mark">PX</span><span>Prometheus X</span></a
+        >
+        <div class="auth-visual-copy">
+          <span class="step-label">Separate workspace</span>
+          <h1>Modules<br />Control.</h1>
+          <p>
+            Manage module identities, supported measurement factors and
+            status in a separate, protected registry.
+          </p>
+        </div>
+        <div class="auth-code">MODULE ADMINISTRATION / SECURE SESSION</div>
+      </section>
+      <section class="auth-form-side">
+        <div class="auth-form">
+          <a class="back-link" href="dashboard.html"
+            >← Back to admin dashboard</a
+          >&nbsp;
+          <span class="step-label"
+            ><span class="step-dot"></span>Module administrator</span
+          >
+          <h2>Sign in to Modules</h2>
+          <p class="lead">
+            Use your module administrator email and password. This is separate from the main admin sign-in.
+          </p>
+          <form id="module-login-form" novalidate>
+            <label for="module-admin-id"
+              >Administrator email<input
+                class="field"
+                id="module-admin-id"
+                name="email"
+                type="email"
+                autocomplete="username"
+                required
+                maxlength="254"
+                placeholder="Administrator email address" /></label
+            ><label for="module-admin-password"
+              >Password<span class="field-wrap"
+                ><input
+                  class="field"
+                  id="module-admin-password"
+                  name="password"
+                  type="password"
+                  autocomplete="current-password"
+                  required
+                  maxlength="256"
+                  placeholder="Enter password"
+                /><button
+                  class="password-toggle"
+                  id="module-password-toggle"
+                  type="button"
+                  aria-label="Show password"
+                  aria-pressed="false"
+                >
+                  Show
+                </button></span
+              ></label
+            >
+            <div
+              id="module-login-error"
+              class="form-error"
+              role="alert"
+              aria-live="polite"
+            ></div>
+            <div
+              id="module-login-status"
+              class="auth-status"
+              role="status"
+              aria-live="polite"
+            ></div>
+            <button class="btn primary" type="submit" id="module-login-submit">
+              Sign in securely
+            </button>
+          </form>
+          <p class="form-note">
+            Your password is checked securely and is never stored on this website.
+          </p>
+        </div>
+      </section>
+    </main>
+    <script src="../js/modules/project-b-config.js"></script>
+    <script src="../js/modules/module-api.js"></script>
+    <script src="../js/core/site-meta.js"></script>
+    <script src="../js/core/footer.js"></script>
+    <script src="../js/core/theme.js"></script>
+    <script src="../js/modules/module-login.js"></script>
+
+  </body>
+</html>

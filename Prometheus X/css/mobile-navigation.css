@@ -1,0 +1,40 @@
+/* Prometheus X: mobile-only workspace navigation */
+.px-mobile-nav-toggle,.px-mobile-nav-overlay{display:none!important}
+@media(max-width:760px){
+ body .px-mobile-nav-toggle{display:flex!important;position:relative;z-index:20;flex:0 0 44px;width:44px;height:44px;min-width:44px;align-items:center;justify-content:center;flex-direction:column;gap:5px;margin:0 10px 0 0;padding:0;border:1px solid var(--line,#dce3e9);border-radius:12px;background:var(--surface,#fff);color:var(--text,#17212b);box-shadow:0 3px 12px #15203312;cursor:pointer}
+ .px-mobile-nav-toggle span{display:block!important;width:19px;height:2px;border-radius:2px;background:currentColor}
+ body .main>.topbar,body .admin-main>.topbar{display:flex;align-items:center;gap:10px;min-width:0}
+ body .topbar>.crumb{min-width:0;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ body .px-mobile-nav-overlay{display:block!important;position:fixed;inset:0;z-index:10000;background:rgba(12,20,30,.48);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+ body .px-mobile-nav-overlay[hidden]{display:none!important}
+ .px-mobile-nav-panel{position:absolute;inset:0 auto 0 0;width:min(88vw,370px);box-sizing:border-box;padding:calc(22px + env(safe-area-inset-top)) 18px calc(20px + env(safe-area-inset-bottom));background:var(--surface,#fff);color:var(--text,#17212b);box-shadow:18px 0 50px #0002;display:flex;flex-direction:column;gap:18px;overflow-y:auto;animation:px-nav-in .2s ease-out}
+ .px-mobile-nav-head{display:flex;align-items:center;justify-content:space-between;padding:0 2px 17px;border-bottom:1px solid var(--line,#e5eaf0)}
+ .px-mobile-nav-head>div{display:flex;flex-direction:column;gap:5px}.px-mobile-nav-kicker{font-size:10px;font-weight:800;letter-spacing:.15em;opacity:.62}.px-mobile-nav-head strong{font-size:20px;letter-spacing:-.025em}
+ .px-mobile-nav-close{width:42px;height:42px;border:1px solid var(--line,#dce3e9);border-radius:12px;background:transparent;color:inherit;font-size:27px;line-height:1;cursor:pointer}
+ .px-mobile-nav-links{display:flex;flex-direction:column;gap:6px}.px-mobile-nav-link{box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:50px;padding:0 14px;border:1px solid transparent;border-radius:12px;color:inherit;text-decoration:none;font-size:15px;font-weight:600}
+ .px-mobile-nav-link>span:last-child{font-size:22px;opacity:.4}.px-mobile-nav-link.is-active,.px-mobile-nav-link[aria-current=page]{background:var(--accent-soft,rgba(65,110,160,.1));border-color:var(--line,#dce3e9);font-weight:750}
+ .px-mobile-nav-bottom{margin-top:auto;padding-top:15px;border-top:1px solid var(--line,#e5eaf0);display:flex;flex-direction:column;gap:9px}.px-mobile-nav-settings{border-color:var(--line,#e5eaf0)}
+ .px-mobile-nav-exit{box-sizing:border-box;display:flex;align-items:center;min-height:49px;padding:0 14px;border:1px solid rgba(190,65,65,.28);border-radius:12px;background:rgba(190,65,65,.07);color:var(--danger,#a83232);font:inherit;font-size:14px;font-weight:700;text-align:left;cursor:pointer}
+ body.px-mobile-nav-open{overflow:hidden!important}
+}
+@keyframes px-nav-in{from{transform:translateX(-12px);opacity:.7}to{transform:translateX(0);opacity:1}}
+@media(prefers-reduced-motion:reduce){.px-mobile-nav-panel{animation:none}}
+
+/* Mobile: remove the legacy fixed bottom workspace tab bar; hamburger is the sole mobile navigation. */
+@media(max-width:760px){
+  body .bottom-nav, body .bottom-navigation, body .mobile-bottom-nav, body .mobile-tabbar,
+  body .mobile-tab-bar, body .workspace-bottom-nav, body .workspace-tabbar, body .app-bottom-nav,
+  body .tab-bar, body .tabbar, body .nav-bottom, body .bottom-tabs, body .mobile-tabs,
+  body nav[aria-label="Primary navigation"], body nav[aria-label="Main navigation"],
+  body nav[aria-label="Workspace navigation"]:not(.px-mobile-nav-links) { display:none !important; }
+  body .px-mobile-nav-overlay nav.px-mobile-nav-links { display:flex !important; }
+}
+
+
+/* Critical fix: the legacy mobile bottom bar is the original .side sidebar itself.
+   Keep it in the DOM so its existing links/exit handler can be reused, but hide it visually on phones. */
+@media (max-width: 760px) {
+  body .side { display: none !important; }
+  body .auth-shell, body .admin-shell { display: block; }
+  body .px-mobile-nav-toggle { flex-shrink: 0; }
+}

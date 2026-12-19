@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <script src="../js/core/theme-bootstrap.js"></script>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Report & Feedback — Prometheus X</title>
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/variables.css" />
+    <link rel="stylesheet" href="../css/authorized/shell.css" />
+    <link rel="stylesheet" href="../css/workspace-exit.css" />
+    <link rel="stylesheet" href="../css/mobile-navigation.css">
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/classic.css">
+  </head>
+  <body data-auth-gate="authorized">
+    <div class="auth-shell">
+      <aside class="side">
+        <a class="side-brand" href="overview.html"
+          ><span class="brand-mark">PX</span><span>Prometheus X</span></a
+        >
+        <div class="side-label">Authorized workspace</div>
+        <nav class="side-nav">
+          <a class="" href="overview.html"><span>Overview</span></a
+          ><a class="" href="analysis.html"><span>Analysis</span></a
+          ><a class="" href="prediction.html"><span>Intelligence</span></a
+          ><a class="" href="past-data.html"><span>Past Data</span></a
+          ><a class="active" href="report.html"
+            ><span>Report & Feedback</span></a
+          >
+        </nav>
+        <div class="side-foot">
+          <a
+            class="btn ghost px-settings-link"
+            href="settings.html"
+            aria-label="Settings"
+            title="Settings"
+            ><span aria-hidden="true">⚙</span></a
+          ><a class="btn ghost" href="../public/index.html" id="exit-link"
+            ><span>Exit workspace</span>↗</a
+          >
+        </div>
+      </aside>
+      <main class="main">
+        <header class="topbar">
+          <span class="crumb">Authorized / Report & Feedback</span>
+          <div class="top-actions"><span class="tag">AUTHORIZED</span></div>
+        </header>
+        <section class="main-content">
+          <div class="page-title">
+            <div>
+              <div class="eyebrow">Support channel</div>
+              <h1>Report & Feedback</h1>
+              <p>
+                Send a clear report about an access problem, website issue, data
+                concern or improvement idea.
+              </p>
+            </div>
+          </div>
+          <div class="report-layout">
+            <section class="report-info card">
+              <div class="eyebrow">Before you submit</div>
+              <h2 class="h2">Make the report useful.</h2>
+              <ul>
+                <li>
+                  <strong>Website issue</strong>Tell us what page and action
+                  produced the problem.
+                </li>
+                <li>
+                  <strong>Access issue</strong>Include the account or module
+                  context without sharing passwords or OTPs.
+                </li>
+                <li>
+                  <strong>Data issue</strong>Identify the module and approximate
+                  timestamp.
+                </li>
+                <li>
+                  <strong>Suggestion</strong>Describe the workflow you want to
+                  improve and why.
+                </li>
+              </ul>
+            </section>
+            <form id="report-form" class="panel card">
+              <div class="form-stack">
+                <div class="form-row">
+                  <div>
+                    <label class="field-label" for="report-name"
+                      >Your name</label
+                    ><input
+                      class="field"
+                      id="report-name"
+                      name="name"
+                      autocomplete="name"
+                      minlength="2"
+                      maxlength="100"
+                      required
+                      placeholder="Name for the report"
+                    />
+                  </div>
+                  <div>
+                    <label class="field-label" for="report-email"
+                      >Verified account email</label
+                    ><input
+                      class="field"
+                      id="report-email"
+                      name="email"
+                      type="email"
+                      readonly
+                      aria-describedby="report-email-note"
+                    /><small id="report-email-note" class="muted"
+                      >Taken from your signed-in account.</small
+                    >
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div>
+                    <label class="field-label" for="report-category"
+                      >Category</label
+                    ><select
+                      class="select"
+                      id="report-category"
+                      name="category"
+                      required
+                    >
+                      <option>Website issue</option>
+                      <option>Access issue</option>
+                      <option>Data issue</option>
+                      <option>Suggestion</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label class="field-label" for="report-subject"
+                      >Subject</label
+                    ><input
+                      class="field"
+                      id="report-subject"
+                      name="subject"
+                      minlength="3"
+                      maxlength="160"
+                      required
+                      placeholder="Short description"
+                    />
+                  </div>
+                </div>
+                <div>
+                  <label class="field-label" for="report-message">Message</label
+                  ><textarea
+                    class="field"
+                    id="report-message"
+                    name="message"
+                    minlength="10"
+                    maxlength="5000"
+                    rows="6"
+                    required
+                    placeholder="Describe what happened or what you would improve."
+                  ></textarea
+                  ><small class="muted"
+                    >Do not include passwords, OTP codes, or secret
+                    credentials.</small
+                  >
+                </div>
+                <button class="btn primary" type="submit">Send report ↗</button>
+                <div
+                  id="report-status"
+                  class="muted"
+                  role="status"
+                  aria-live="polite"
+                ></div>
+              </div>
+            </form>
+          </div>
+        </section>
+        <footer class="px-site-footer" role="contentinfo">
+          <span
+            ><strong>Prometheus X</strong> · Environmental Monitoring &amp;
+            Wildfire Awareness</span
+          ><span
+            >© <span data-px-year></span> Prometheus X · Version
+            <span data-px-version>1.0.0</span></span
+          >
+        </footer>
+      </main>
+    </div>
+    <!-- PX CORE -->
+    <script src="../js/supabase/supabase-config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+    <script src="../js/supabase/supabase-client.js"></script>
+    <script src="../js/supabase/supabase-auth.js"></script>
+    <script src="../js/core/config.js"></script>
+    <script src="../js/core/api.js"></script>
+    <script src="../js/core/ui.js"></script>
+    <script src="../js/supabase/role-guard.js"></script>
+    <script src="../js/supabase/auth-guard.js"></script>
+    <script src="../js/authorized/gate.js"></script>
+    <script src="../js/authorized/report.js"></script>
+    <script src="../js/authorized/workspace-legacy.js"></script>
+
+    <script src="../js/core/workspace-exit.js"></script>
+    <script src="../js/core/site-meta.js"></script>
+    <script src="../js/core/footer.js"></script>
+    <script src="../js/core/theme-settings.js"></script>
+    <script src="../js/core/theme.js"></script>
+    <script src="../js/core/mobile-navigation.js"></script>
+</body>
+</html>

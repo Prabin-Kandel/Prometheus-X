@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <script src="../js/core/theme-bootstrap.js"></script>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Analysis — Prometheus X</title>
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/variables.css" />
+    <link rel="stylesheet" href="../css/authorized/shell.css" />
+    <link rel="stylesheet" href="../css/workspace-exit.css" />
+    <link rel="stylesheet" href="../css/mobile-navigation.css">
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/classic.css">
+  </head>
+  <body data-auth-gate="authorized">
+    <div class="auth-shell">
+      <aside class="side">
+        <a class="side-brand" href="overview.html"
+          ><span class="brand-mark">PX</span><span>Prometheus X</span></a
+        >
+        <div class="side-label">Authorized workspace</div>
+        <nav class="side-nav">
+          <a class="" href="overview.html"><span>Overview</span></a
+          ><a class="active" href="analysis.html"><span>Analysis</span></a
+          ><a class="" href="prediction.html"><span>Intelligence</span></a
+          ><a class="" href="past-data.html"><span>Past Data</span></a
+          ><a class="" href="report.html"><span>Report & Feedback</span></a>
+        </nav>
+        <div class="side-foot">
+          <a
+            class="btn ghost px-settings-link"
+            href="settings.html"
+            aria-label="Settings"
+            title="Settings"
+            ><span aria-hidden="true">⚙</span></a
+          ><a class="btn ghost" href="../public/index.html" id="exit-link"
+            ><span>Exit workspace</span>↗</a
+          >
+        </div>
+      </aside>
+      <main class="main">
+        <header class="topbar">
+          <span class="crumb">Authorized / Analysis</span>
+          <div class="top-actions"><span class="tag">AUTHORIZED</span></div>
+        </header>
+        <section class="main-content">
+          <div class="page-title">
+            <div>
+              <div class="eyebrow">Data analysis</div>
+              <h1>Analysis</h1>
+              <p>
+                Every measurement gets its own time-series view. No data is
+                invented before hardware is connected.
+              </p>
+            </div>
+            <div class="module-select">
+              <label>MODULE</label
+              ><select class="select">
+                <option>No modules registered</option>
+              </select>
+            </div>
+          </div>
+          <div class="panel card">
+            <div class="panel-head">
+              <div>
+                <div class="panel-title">Analysis window</div>
+                <div class="panel-sub">
+                  Select a module and later choose a time range such as 24
+                  hours, 7 days, 30 days or a custom period.
+                </div>
+              </div>
+              <span class="tag">10 DATA SERIES</span>
+            </div>
+            <div class="form-row">
+              <select class="select">
+                <option>Time range — waiting for data</option></select
+              ><select class="select">
+                <option>All available measurements</option>
+              </select>
+            </div>
+          </div>
+          <div class="analysis-grid">
+            <article class="chart-card card">
+              <div class="chart-title">
+                <strong>Temperature</strong><span class="chart-unit">°C</span>
+              </div>
+              <div class="chart-space">
+                <div class="chart-empty">No temperature readings available</div>
+              </div>
+              <div class="chart-footer">
+                <span>MIN —</span><span>AVG —</span><span>MAX —</span>
+              </div>
+            </article>
+            <article class="chart-card card">
+              <div class="chart-title">
+                <strong>Humidity</strong><span class="chart-unit">% RH</span>
+              </div>
+              <div class="chart-space">
+                <div class="chart-empty">No humidity readings available</div>
+              </div>
+              <div class="chart-footer">
+                <span>MIN —</span><span>AVG —</span><span>MAX —</span>
+              </div>
+            </article>
+            <article class="chart-card card">
+              <div class="chart-title">
+                <strong>Pressure</strong><span class="chart-unit">hPa</span>
+              </div>
+              <div class="chart-space">
+                <div class="chart-empty">No pressure readings available</div>
+              </div>
+              <div class="chart-footer">
+                <span>MIN —</span><span>AVG —</span><span>MAX —</span>
+              </div>
+            </article>
+            <article class="chart-card card">
+              <div class="chart-title">
+                <strong>Soil Moisture</strong><span class="chart-unit">%</span>
+              </div>
+              <div class="chart-space">
+                <div class="chart-empty">
+                  No soil moisture readings available
+                </div>
+              </div>
+              <div class="chart-footer">
+                <span>MIN —</span><span>AVG —</span><span>MAX —</span>
+              </div>
+            </article>
+            <article class="chart-card card">
+              <div class="chart-title">
+                <strong>Wind Speed</strong><span class="chart-unit">m/s</span>
+              </div>
+              <div class="chart-space">
+                <div class="chart-empty">No wind speed readings available</div>
+              </div>
+              <div class="chart-footer">
+                <span>MIN —</span><span>AVG —</span><span>MAX —</span>
+              </div>
+            </article>
+            <article class="chart-card card">
+              <div class="chart-title">
+                <strong>Wind Direction</strong><span class="chart-unit">°</span>
+              </div>
+              <div class="chart-space">
+                <div class="chart-empty">
+                  No wind direction readings available
+                </div>
+              </div>
+              <div class="chart-footer">
+                <span>MIN —</span><span>AVG —</span><span>MAX —</span>
+              </div>
+            </article>
+            <article class="chart-card card">
+              <div class="chart-title">
+                <strong>PM1.0</strong><span class="chart-unit">µg/m³</span>
+              </div>
+              <div class="chart-space">
+                <div class="chart-empty">No pm1.0 readings available</div>
+              </div>
+              <div class="chart-footer">
+                <span>MIN —</span><span>AVG —</span><span>MAX —</span>
+              </div>
+            </article>
+            <article class="chart-card card">
+              <div class="chart-title">
+                <strong>PM2.5</strong><span class="chart-unit">µg/m³</span>
+              </div>
+              <div class="chart-space">
+                <div class="chart-empty">No pm2.5 readings available</div>
+              </div>
+              <div class="chart-footer">
+                <span>MIN —</span><span>AVG —</span><span>MAX —</span>
+              </div>
+            </article>
+            <article class="chart-card card">
+              <div class="chart-title">
+                <strong>PM10</strong><span class="chart-unit">µg/m³</span>
+              </div>
+              <div class="chart-space">
+                <div class="chart-empty">No pm10 readings available</div>
+              </div>
+              <div class="chart-footer">
+                <span>MIN —</span><span>AVG —</span><span>MAX —</span>
+              </div>
+            </article>
+            <article class="chart-card card">
+              <div class="chart-title">
+                <strong>MQ-2 Reading</strong
+                ><span class="chart-unit">raw / calibrated</span>
+              </div>
+              <div class="chart-space">
+                <div class="chart-empty">
+                  No mq-2 reading readings available
+                </div>
+              </div>
+              <div class="chart-footer">
+                <span>MIN —</span><span>AVG —</span><span>MAX —</span>
+              </div>
+            </article>
+          </div>
+        </section>
+        <footer class="px-site-footer" role="contentinfo">
+          <span
+            ><strong>Prometheus X</strong> · Environmental Monitoring &amp;
+            Wildfire Awareness</span
+          ><span
+            >© <span data-px-year></span> Prometheus X · Version
+            <span data-px-version>1.0.0</span></span
+          >
+        </footer>
+      </main>
+    </div>
+    <!-- PX CORE -->
+    <script src="../js/modules/project-b-config.js"></script>
+    <script src="../js/supabase/supabase-config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+    <script src="../js/supabase/supabase-client.js"></script>
+    <script src="../js/supabase/supabase-auth.js"></script>
+    <script src="../js/core/config.js"></script>
+    <script src="../js/core/api.js"></script>
+    <script src="../js/core/ui.js"></script>
+    <script src="../js/supabase/role-guard.js"></script>
+    <script src="../js/supabase/auth-guard.js"></script>
+    <script src="../js/authorized/gate.js"></script>
+    <script src="../js/authorized/project-b-data.js"></script>
+    <script src="../js/authorized/workspace.js"></script>
+    <script src="../js/authorized/analysis-project-b.js"></script>
+
+    <script src="../js/core/workspace-exit.js"></script>
+    <script src="../js/core/site-meta.js"></script>
+    <script src="../js/core/footer.js"></script>
+    <script src="../js/core/theme-settings.js"></script>
+    <script src="../js/core/theme.js"></script>
+    <script src="../js/core/mobile-navigation.js"></script>
+</body>
+</html>

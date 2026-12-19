@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <script src="../js/core/theme-bootstrap.js"></script>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Admin Verification — Prometheus X</title>
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/variables.css" />
+    <link rel="stylesheet" href="../css/authorized/auth.css" />
+    <link rel="stylesheet" href="../css/admin/shell.css" />
+    <link rel="stylesheet" href="../css/admin/phase2-gate.css" />
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/classic.css">
+  </head>
+  <body>
+    <main class="auth-page">
+      <section class="auth-visual">
+        <a class="auth-brand" href="../public/index.html"
+          ><span class="brand-mark">PX</span
+          ><span>Prometheus X / Admin</span></a
+        >
+        <div class="auth-visual-copy">
+          <div class="eyebrow admin-badge">Second factor</div>
+          <h1>Verify the administrator.</h1>
+          <p>
+            The control center opens only after the administrator completes
+            email verification.
+          </p>
+        </div>
+        <div class="auth-code">PX / ADMIN / 02</div>
+      </section>
+      <section class="auth-form-side">
+        <div class="auth-form">
+          <a class="back-link" href="login.html">← Back to credentials</a>
+          <div class="eyebrow admin-badge">Email verification</div>
+          <h2>Enter OTP</h2>
+          <p class="lead">
+            Enter the 8-digit code delivered to the administrator email.
+          </p>
+          <form id="admin-otp">
+            <div>
+              <label class="field-label">8-digit verification code</label
+              ><input
+                id="otp-code"
+                class="field otp-input"
+                inputmode="numeric"
+                maxlength="8"
+                autocomplete="one-time-code"
+                placeholder="00000000"
+                required
+              />
+            </div>
+            <div id="form-error" class="form-error"></div>
+            <button class="btn primary" type="submit">
+              Open control center ↗
+            </button>
+          </form>
+          <p class="form-note">
+            <button class="text-btn" type="button" data-resend-otp>
+              Resend code
+            </button>
+            ·
+            <button class="text-btn" type="button" data-change-email>
+              Change email
+            </button>
+          </p>
+        </div>
+      </section>
+    </main>
+    <!-- PX CORE -->
+    <script src="../js/supabase/supabase-config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+    <script src="../js/supabase/supabase-client.js"></script>
+
+    <script src="../js/core/config.js"></script>
+    <script src="../js/core/api.js"></script>
+    <script src="../js/core/ui.js"></script>
+    <script src="../js/supabase/otp-ui.js"></script>
+
+    <script type="module" src="../js/admin/phase2-gate.js"></script>
+    <script src="../js/core/site-meta.js"></script>
+    <script src="../js/core/footer.js"></script>
+    <script src="../js/core/theme.js"></script>
+
+  </body>
+</html>

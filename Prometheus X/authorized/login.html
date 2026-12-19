@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <script src="../js/core/theme-bootstrap.js"></script>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Authorized Sign In — Prometheus X</title>
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/variables.css" />
+    <link rel="stylesheet" href="../css/authorized/auth.css" />
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/classic.css">
+  </head>
+  <body>
+    <main class="auth-page">
+      <section class="auth-visual">
+        <a class="auth-brand" href="../public/index.html"
+          ><span class="brand-mark">PX</span><span>Prometheus X</span></a
+        >
+        <div class="auth-visual-copy">
+          <div class="eyebrow">Private monitoring workspace</div>
+          <h1>See the field as data.</h1>
+          <p>
+            Authorized access connects approved accounts to active modules,
+            analysis and operational views.
+          </p>
+        </div>
+        <div class="auth-code">PX / AUTHORIZED / 02</div>
+      </section>
+      <section class="auth-form-side">
+        <div class="auth-form">
+          <a class="back-link" href="../public/index.html"
+            >← Back to public site</a
+          >
+          <div class="eyebrow">Authorized access</div>
+          <h2>Sign in</h2>
+          <p class="lead">
+            Enter your approved email address. We will send you an 8-digit sign-in code.
+          </p>
+          <form id="authorized-login">
+            <div>
+              <label class="field-label">Email address</label
+              ><input
+                id="email"
+                class="field"
+                type="email"
+                autocomplete="email"
+                required
+                placeholder="you@example.com"
+              />
+            </div>
+            <div
+              id="form-error"
+              class="form-error"
+              role="alert"
+              aria-live="polite"
+            ></div>
+            <div
+              id="auth-status"
+              class="form-note"
+              role="status"
+              aria-live="polite"
+            ></div>
+            <button class="btn primary" type="submit">
+              Continue to verification ↗
+            </button>
+          </form>
+          <div class="auth-small">
+            <span>No account?</span
+            ><a href="../public/index.html#contact">Request access</a>
+          </div>
+          <p class="form-note">
+            Only approved email addresses can sign in.
+          </p>
+        </div>
+      </section>
+    </main>
+    <!-- PX CORE -->
+    <script src="../js/supabase/supabase-config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+    <script src="../js/supabase/supabase-client.js"></script>
+    <script src="../js/supabase/supabase-auth.js"></script>
+    <script src="../js/core/config.js"></script>
+    <script src="../js/core/api.js"></script>
+    <script src="../js/core/ui.js"></script>
+    <script src="../js/authorized/auth.js"></script>
+
+    <script src="../js/core/site-meta.js"></script>
+    <script src="../js/core/footer.js"></script>
+    <script src="../js/core/theme.js"></script>
+
+  </body>
+</html>
