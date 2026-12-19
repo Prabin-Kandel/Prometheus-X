@@ -68,7 +68,30 @@ Hardware → Backend/API → Database → Data Processing → Web Dashboard
 
 The software will receive actual hardware data, store it, analyze environmental conditions, calculate risk-assessment scores, and display the results.
 
-## 7. Development Plan
+## 7. AI Integration and AI-Assisted Development
+
+### A. AI-Assisted Software Development
+AI tools will be used during project development to support:
+- Frontend design and development
+- Backend development and API implementation
+- Database design and queries
+- Debugging and error resolution
+- Code optimization and documentation
+- Testing and troubleshooting
+
+All AI-assisted code and suggestions will be reviewed, tested, and integrated by the software development team.
+
+### B. AI in the Agni Niyantran System
+AI may also be integrated into the actual system for:
+- Environmental data pattern recognition
+- Anomaly detection
+- Historical trend analysis
+- Supporting environmental fire-risk assessment
+
+The actual AI features will depend on available data, suitable models, and testing.
+
+
+## 8. Development Plan
 1. Project and GitHub setup
 2. Frontend development
 3. Backend and database setup
@@ -77,7 +100,7 @@ The software will receive actual hardware data, store it, analyze environmental 
 6. Hardware integration
 7. Testing and deployment
 
-## 8. Hardware Details — To Be Added
+## 9. Hardware Details — To Be Added
 *This section will be completed using specifications provided by the hardware team.*
 
 - Microcontroller:
