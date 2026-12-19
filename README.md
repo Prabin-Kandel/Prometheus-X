@@ -27,7 +27,7 @@ Agni Niyantran is a forest fire risk monitoring and environmental assessment sys
 | Authentication | Supabase Auth |
 | Charts | Apache ECharts |
 | Maps | Leaflet |
-| Hosting | Cloudflare |
+| Hosting | Github |
 | Version Control | GitHub |
 
 ## 4. Website Structure
