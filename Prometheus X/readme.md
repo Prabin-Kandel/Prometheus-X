@@ -105,8 +105,7 @@ Prometheus X consists of a frontend application, backend services, database infr
 - Supabase Authentication
 - Email-based verification
 
-### Deployment
-- Cloudflare Workers
+
 
 ---
 
