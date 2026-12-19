@@ -1,11 +1,13 @@
-# AGNI NIYANTRAN — SOFTWARE DEVELOPMENT PLAN
+# PROMETHEUS X — SOFTWARE DEVELOPMENT PLAN
 
 **Tagline:** Monitor. Assess. Protect.
 
 ## 1. Project Overview
-Agni Niyantran is a forest fire risk monitoring and environmental assessment system. It collects environmental data from multiple hardware modules and displays readings, analysis, risk assessments, and GPS locations through a web platform.
+
+Prometheus X is a forest fire risk monitoring and environmental assessment system. It collects environmental data from multiple hardware modules and displays readings, analysis, risk assessments, and GPS locations through a web platform.
 
 ## 2. Software Responsibilities
+
 - Frontend development
 - Backend development
 - Database management
@@ -27,12 +29,13 @@ Agni Niyantran is a forest fire risk monitoring and environmental assessment sys
 | Authentication | Supabase Auth |
 | Charts | Apache ECharts |
 | Maps | Leaflet |
-| Hosting | Github |
-| Version Control | GitHub |
+| Hosting / Deployment | To be finalized |
+| Version Control | Git and GitHub |
 
 ## 4. Website Structure
 
 ### A. Public Website
+
 - Home
 - About the Project
 - How It Works
@@ -41,11 +44,13 @@ Agni Niyantran is a forest fire risk monitoring and environmental assessment sys
 - Administrator Login
 
 ### B. Authorized Dashboard
+
 1. **Overview** — Module status, latest readings, and overall risk assessment.
 2. **Analysis** — Environmental readings, interactive charts, and module comparisons.
 3. **Prediction / Fire Risk Assessment** — Risk scores, individual module assessments, historical trends, and GPS map.
 
 ### C. Administrator Dashboard
+
 1. **Overview**
 2. **Analysis**
 3. **Prediction / Fire Risk Assessment**
@@ -53,6 +58,7 @@ Agni Niyantran is a forest fire risk monitoring and environmental assessment sys
 5. **Module Management** — Register, edit, activate, deactivate, and remove monitoring modules.
 
 ## 5. Environmental Data
+
 The software will process data received from hardware:
 
 - Temperature
@@ -64,14 +70,16 @@ The software will process data received from hardware:
 
 ## 6. System Architecture
 
-Hardware → Backend/API → Database → Data Processing → Web Dashboard
+**Hardware → Backend/API → Database → Data Processing → Web Dashboard**
 
 The software will receive actual hardware data, store it, analyze environmental conditions, calculate risk-assessment scores, and display the results.
 
 ## 7. AI Integration and AI-Assisted Development
 
 ### A. AI-Assisted Software Development
+
 AI tools will be used during project development to support:
+
 - Frontend design and development
 - Backend development and API implementation
 - Database design and queries
@@ -81,22 +89,26 @@ AI tools will be used during project development to support:
 
 All AI-assisted code and suggestions will be reviewed, tested, and integrated by the software development team.
 
-### B. AI in the Agni Niyantran System
+### B. AI in the Prometheus X System
+
 AI may also be integrated into the actual system for:
+
 - Environmental data pattern recognition
 - Anomaly detection
 - Historical trend analysis
 - Supporting environmental fire-risk assessment
 
 The actual AI features will depend on available data, suitable models, and testing.
-### AI Tools Used
+
+### C. AI Tools Used
+
 - **ChatGPT (OpenAI):** Project planning, software architecture, frontend and backend development assistance, debugging, and technical guidance.
 - **Additional AI Tools:** Other AI tools may be used for coding assistance, problem-solving, and development tasks as required.
 
 **Note:** AI-generated code and suggestions will be reviewed, modified, and tested before implementation.
 
-
 ## 8. Development Plan
+
 1. Project and GitHub setup
 2. Frontend development
 3. Backend and database setup
@@ -106,6 +118,7 @@ The actual AI features will depend on available data, suitable models, and testi
 7. Testing and deployment
 
 ## 9. Hardware Details — To Be Added
+
 *This section will be completed using specifications provided by the hardware team.*
 
 - Microcontroller:
