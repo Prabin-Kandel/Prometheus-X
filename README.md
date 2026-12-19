@@ -89,6 +89,11 @@ AI may also be integrated into the actual system for:
 - Supporting environmental fire-risk assessment
 
 The actual AI features will depend on available data, suitable models, and testing.
+### AI Tools Used
+- **ChatGPT (OpenAI):** Project planning, software architecture, frontend and backend development assistance, debugging, and technical guidance.
+- **Additional AI Tools:** Other AI tools may be used for coding assistance, problem-solving, and development tasks as required.
+
+**Note:** AI-generated code and suggestions will be reviewed, modified, and tested before implementation.
 
 
 ## 8. Development Plan
