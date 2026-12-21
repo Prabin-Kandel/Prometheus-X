@@ -1,9 +1,0 @@
-flask
-requests
-pyserial
-pandas
-numpy
-scikit-learn
-xgboost
-joblib
-matplotlib
