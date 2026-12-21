@@ -1,1 +1,0 @@
-(function(){'use strict';var meta=window.PX_SITE_META||{version:'1.0.0'};document.querySelectorAll('[data-px-year]').forEach(function(el){el.textContent=String(new Date().getFullYear());});document.querySelectorAll('[data-px-version]').forEach(function(el){el.textContent=meta.version;});})();
